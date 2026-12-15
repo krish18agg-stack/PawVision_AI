@@ -107,7 +107,7 @@ Input  3 × 224 × 224
 ### 1. Clone and install
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/krish18agg-stack/PawVision_AI.git>
 cd <your-repo-folder>
 
 pip install torch torchvision pandas numpy matplotlib seaborn scikit-learn pillow kagglehub jupyter
