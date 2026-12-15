@@ -108,7 +108,7 @@ Input  3 × 224 × 224
 
 ```bash
 git clone <https://github.com/krish18agg-stack/PawVision_AI.git>
-cd <your-repo-folder>
+cd <PawVision_AIr>
 
 pip install torch torchvision pandas numpy matplotlib seaborn scikit-learn pillow kagglehub jupyter
 ```
